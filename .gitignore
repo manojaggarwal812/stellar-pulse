@@ -1,0 +1,24 @@
+# Rust
+target/
+
+# Stellar CLI
+.soroban/
+.stellar/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Deployment secrets
+deployment.local.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test snapshots (regenerated)
+**/test_snapshots/
