@@ -22,26 +22,26 @@ https://stellar-pulse.vercel.app
 
 ## Contract Deployment Addresses
 
-After running `npm run deploy`, copy from `deployment.json`:
+Deployed on Stellar Testnet (see `deployment.json`):
 
-| Contract | Field |
-|----------|-------|
-| Campaign Registry | `registryContractId` |
-| Escrow Vault | `escrowContractId` |
+| Contract | Address |
+|----------|---------|
+| Campaign Registry | `CCTCWVULMHJDM7QBM7FPVR7EP37NK5UMTUPFYMPAQZBU6M2XOPLPJHRO` |
+| Escrow Vault | `CCSKWZGQBVFCHBV2XDSXB7UIFLFJZRGXFE6A5E3RGVNENBUH4TJVQUAV` |
 
 Explorer links:
-- Registry: `https://stellar.expert/explorer/testnet/contract/{REGISTRY_ID}`
-- Escrow: `https://stellar.expert/explorer/testnet/contract/{ESCROW_ID}`
+- Registry: https://stellar.expert/explorer/testnet/contract/CCTCWVULMHJDM7QBM7FPVR7EP37NK5UMTUPFYMPAQZBU6M2XOPLPJHRO
+- Escrow: https://stellar.expert/explorer/testnet/contract/CCSKWZGQBVFCHBV2XDSXB7UIFLFJZRGXFE6A5E3RGVNENBUH4TJVQUAV
 
 ## Transaction Hash
 
-The deploy script runs a sample `contribute` inter-contract transaction. Find the hash:
+Sample inter-contract contribution transaction:
 
-```bash
-stellar tx list --network testnet --limit 5
+```
+18bbd62a034c54d4db83a17b3f25f78d9f259aef2ae520159d849f445dc69cda
 ```
 
-Or check the explorer link shown in the frontend after contributing.
+Explorer: https://stellar.expert/explorer/testnet/tx/18bbd62a034c54d4db83a17b3f25f78d9f259aef2ae520159d849f445dc69cda
 
 ## Screenshots Required
 
