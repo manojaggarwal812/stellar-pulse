@@ -1,0 +1,16 @@
+{
+  "name": "stellar-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stellar Orange Belt Level 3 - Decentralized crowdfunding dApp",
+  "scripts": {
+    "test": "cargo test && npm --prefix frontend test",
+    "test:contracts": "cargo test",
+    "test:frontend": "npm --prefix frontend test",
+    "build": "stellar contract build && npm --prefix frontend run build",
+    "build:contracts": "stellar contract build",
+    "build:frontend": "npm --prefix frontend run build",
+    "dev": "npm --prefix frontend run dev",
+    "deploy": "node scripts/deploy.mjs"
+  }
+}
